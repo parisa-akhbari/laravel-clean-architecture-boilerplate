@@ -1,6 +1,5 @@
 <?php
 
-//namespace App\Http\Requests\Admin\User;
 namespace App\Http\ApiRequests\Admin\Category;
 
 //use Illuminate\Foundation\Http\FormRequest;
