@@ -38,8 +38,7 @@ class CategoryController extends Controller
     public function index(Request $request)
     {
         $categories = $this->service->paginate(
-            array_merge($request->all(), ['only_roots' => true]), 
-            100 
+            array_merge($request->all(), ['only_roots' => true]), 100 
         );
 
         return ApiResponseHandler::handle(
@@ -51,11 +50,7 @@ class CategoryController extends Controller
 
     public function update(CategoryUpdateApiRequest $request, Category $category)
     {
-        $category = $this->service->update(
-            $category,
-            $request->validated(),
-            $request->file('image')
-        );
+        $category = $this->service->update($category,$request->validated(),$request->file('image'));
 
         return ApiResponseHandler::handle(
             result: $category,
