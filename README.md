@@ -18,12 +18,12 @@ Robust Interceptors: On the frontend, I implement Axios interceptors to globally
 
 Validation & Security: Implementing custom ApiFormRequest classes to ensure that data integrity is enforced at the entry point, keeping the controller logic clean and focused solely on orchestration.
 
+Validation Strategy: To maintain clean controllers and reusable logic, I implement custom ApiFormRequest classes. Validation rules are centralized within dedicated Rule classes (e.g., CategoryRule) to ensure consistency between Store and Update operations and to keep the request classes lightweight and focused on authorization and input mapping.
+
 Key Benefits of this Architecture:
 
 Scalability: Easily add new features without breaking existing ones.
 Maintainability: Bugs are isolated within specific layers (Service vs. Repository).
 Testability: High degree of decoupling allows for comprehensive Unit and Integration testing.
-
-Validation Strategy: To maintain clean controllers and reusable logic, I implement custom ApiFormRequest classes. Validation rules are centralized within dedicated Rule classes (e.g., CategoryRule) to ensure consistency between Store and Update operations and to keep the request classes lightweight and focused on authorization and input mapping.
 
 “This repository serves as a professional boilerplate. The architecture is designed to be highly reusable; developers can easily implement new modules by simply following the established Service-Repository-Controller pattern.”
